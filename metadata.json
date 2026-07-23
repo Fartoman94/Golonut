@@ -1,0 +1,6 @@
+{
+  "name": "Golonut Distribuciones - Rosario",
+  "description": "Distribuidora de golosinas, bebidas, alfajores y comestibles en Rosario Centro. Presidente Roca 322. Pedidos rápidos para kioscos y comercios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
